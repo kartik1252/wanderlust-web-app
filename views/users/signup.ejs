@@ -1,0 +1,83 @@
+<% layout("/layouts/boilerplate") %>
+
+<div class="row mt-5 mb-5">
+    <div class="col-md-6 offset-md-3">
+
+        <div class="card signup-card">
+            <div class="card-body p-4">
+
+                <h1 class="signup-title text-center mb-4">
+                    SignUp on <span>Wanderlust</span>
+                </h1>
+
+                <form method="POST" action="/signup" 
+                      novalidate class="needs-validation">
+
+                    <div class="mb-3">
+                        <label for="username" class="form-label">
+                            Username
+                        </label>
+
+                        <input
+                            name="username"
+                            id="username"
+                            placeholder="Enter a username"
+                            type="text"
+                            class="form-control"
+                            required
+                        >
+
+                        <div class="valid-feedback">
+                            Username looks good!
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label">
+                            Email
+                        </label>
+
+                        <input
+                            name="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            type="email"
+                            class="form-control"
+                            required
+                        >
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="password" class="form-label">
+                            Password
+                        </label>
+
+                        <input
+                            name="password"
+                            id="password"
+                            placeholder="Enter a password"
+                            type="password"
+                            class="form-control"
+                            required
+                        >
+                    </div>
+
+                    <button
+                        style="background-color: #fe424d;font-size:17px;color:#ffffff;"
+                        class="btn  signup-btn w-100"
+                        type="submit">
+                        <b>SignUp</b><i class="fa-solid fa-right-to-bracket ms-2"></i>
+                    </button>
+
+                </form>
+
+                <p class="text-center mt-4 mb-0">
+                    Already have an account?
+                    <a href="/login" class="login-link">Log in</a>
+                </p>
+
+            </div>
+        </div>
+
+    </div>
+</div>
