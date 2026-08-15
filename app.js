@@ -21,7 +21,7 @@ const LocalStrategy = require('passport-local');
 const listingRouter = require("./routes/listing.js");
 const reviewsRouter = require("./routes/review.js");
 const userRouter = require("./routes/user.js");
-
+const port = process.env.PORT || 8080;
 
 // const MONGO_URL = "mongodb://127.0.0.1:27017/wanderlust";
 const dbUrl = process.env.ATLASDB_URL;
@@ -108,7 +108,6 @@ main()
     res.status(statusCode).render("error.ejs", { message});
    });
 
-    app.listen(8080, () => {
-        console.log("server is listening to port 8080");
-    });
-
+app.listen(port, () => {
+    console.log(`server is listening to port ${port}`);
+});
